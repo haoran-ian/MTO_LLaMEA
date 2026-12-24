@@ -1,0 +1,6 @@
+Minimize 1 minus mean MTO-AOCC. Each call advances one global clock for all
+tasks. After each call every visited task earns
+utility = 1 - log1p(best - optimum) / log1p(worst - optimum).
+An unvisited task earns zero. Bounds are evaluator-only. High utility early
+and throughout the run helps. Utility is averaged over calls, tasks, cases
+and seeds.

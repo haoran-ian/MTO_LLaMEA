@@ -1,0 +1,5 @@
+# Python 3.10; versions used by the PFMT reference environment.
+numpy==1.26.0
+music21==9.1.0
+torch==2.2.2
+ioh==0.3.18

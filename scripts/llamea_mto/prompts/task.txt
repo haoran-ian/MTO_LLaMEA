@@ -1,0 +1,22 @@
+Design an optimizer that jointly minimizes the supplied piano-fingering tasks.
+Each task has its own objective and best solution. You decide how to search
+and whether to share information across tasks.
+
+Implement one class with __init__(self, budget, dim) and __call__(self, tasks).
+Each task(x) returns a scalar for a finite NumPy vector x in [0,1]^dim.
+Some tasks may ignore trailing coordinates. Use only objective calls and
+the read-only task.state.evaluations counter. Never modify task state.
+
+Use exactly budget // len(tasks) evaluations on each task. The total budget
+is divisible by the task count. Evaluating one vector on two tasks costs two
+calls. Return (best_values, best_vectors) as NumPy arrays of shapes
+(len(tasks),) and (len(tasks), dim) containing each task's lowest observed
+value and the vector that produced it.
+
+{objective}
+Use only NumPy and np.random for randomness. Do not set seeds
+or hard-code solutions. Return one complete class in the requested format.
+
+The same code will also run with 100,000 calls and hundreds of variables.
+Keep the work per call linear in dim and independent of the number of past
+calls. Keep memory bounded independently of budget. Only import numpy.

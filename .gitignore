@@ -1,0 +1,16 @@
+.venv/
+.venv-llamea/
+__pycache__/
+*.egg-info/
+third_party/
+runs/
+.venv-benchmark/
+benchmark_results/
+.ipynb_checkpoints/
+AGENTS.md
+Makefile
+/third_party
+/paper_benchmark
+/scripts/snapshots/
+/scripts/llamea_mto/generated/
+scripts/benchmark_results

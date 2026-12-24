@@ -1,0 +1,4 @@
+Maximize median final improvement over differential evolution (DE) at the
+same evaluation budget. For each task, average the final best values across
+seeds, then compute 100 * (1 - your mean / DE mean). The loss minimized is
+the negative median of these percentages across task instances.

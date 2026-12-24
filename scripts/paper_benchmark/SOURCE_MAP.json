@@ -1,0 +1,90 @@
+{
+  "official_repository": "https://github.com/anandaphan/pfmt-representation",
+  "mtop_repository": "https://github.com/intLyc/MTO-Platform",
+  "commits": {
+    "pfmt-representation": "5c0d875603ffd0ad5ad3ba14fbcda7390ecb8111",
+    "MTO-Platform": "df73a9d8569740ef92a6d15e3c79fd33f6ba3644"
+  },
+  "implemented": {
+    "GA": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Single-task/Genetic Algorithm/GA/GA.m",
+      "sha256": "d8a535476e21d43ce16fa1ed97a3acd3e390b366f904b27a3790edf38a4a9bd3"
+    },
+    "DE": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Single-task/Differential Evolution/DE/DE.m",
+      "sha256": "68c569c14580c8c2fe7e5be6ec52f639fa6853c4214fd81f5c177df1174e7529"
+    },
+    "CMA-ES": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Single-task/Evolution Strategy/CMA-ES/CMA_ES.m",
+      "sha256": "0f389311c3cf9701872299795c741281824fc3d685fae4bd0f1143c79252f4ea"
+    },
+    "BLKT-DE": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-population/BLKT-DE/BLKT_DE.m",
+      "sha256": "97551cda1951f9e62a039dbef2bf869fc6e5fe5159f9f8d8d75a8222cc0f8126"
+    },
+    "MKTDE": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-population/MKTDE/MKTDE.m",
+      "sha256": "cec4b0440ce792ecc5ee629dc1ad6373efcc2ed7a6a8c44febd220b9bcc33166"
+    },
+    "AT-MFEA": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-factorial/AT-MFEA/AT_MFEA.m",
+      "sha256": "c04612818108d802fe3ca980b39269ff82de9d4b861a112294cc7db1297f2e99"
+    },
+    "MFEA-AKT": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-factorial/MFEA-AKT/MFEA_AKT.m",
+      "sha256": "9faa9a75f428d757a8d6fbc0f0e06b10a4167d8dcad3eefbe83c3397288350ce"
+    },
+    "MFEA-DGD": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-factorial/MFEA-DGD/MFEA_DGD.m",
+      "sha256": "d90b9e8a163ffbbec8c9c53a8c99fd1d88b1add64fdadc383131c42819ad4a2e"
+    },
+    "MFMP": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-population/MFMP/MFMP.m",
+      "sha256": "39c9f90ef360f1a2fb6b9dc7d4d646657b1235ff5b85fe62120a9c9fc1b00a7d"
+    },
+    "MTEA-AD": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-population/MTEA-AD/MTEA_AD.m",
+      "sha256": "2e37a9d7ab6077d81165e29ab3ec0602c794823fd98f7c8fa919c79cd723a244"
+    },
+    "MTES-KG": {
+      "source": "scripts/third_party/MTO-Platform/MTO/Algorithms/Multi-task/Multi-population/MTES-KG/MTES_KG.m",
+      "sha256": "7318d4a589cefb9ad60e1fd5ae8506d0a01b6c563d4179b3ce8b46aa359b54b2"
+    }
+  },
+  "data_wheel_sha256": "ad363a59aba2d3128d476468faeba1e7e2d56014ef64ed3fb290cfdf81b84c53",
+  "paper_table_II_BLKT_DE_percent": {
+    "R1": 8.11,
+    "R2": 11.56,
+    "R3": 27.27,
+    "R4": 5.15,
+    "R5": 5.69
+  },
+  "reproduction_assumptions": [
+    "Paper gives no exact MToP revision or original random seeds.",
+    "DE family: official constructor budget of 100000 total, evenly divided. Paper text states 100000 per task.",
+    "Existing NPZ data rather than unavailable raw PIG TXT."
+  ],
+  "benchmark_data_sha256": {
+    "002.npz": "d123ec8d3923760941c94d6e8bf8485926374345fe488b7965d9067c5c94f02f",
+    "046.npz": "202648de4e1b1a522cd288cfcda33abb8e9b4d43be30b85d361eb14c896796ee",
+    "145.npz": "7868c500f173e78040c001f33b0b2ef72820999afd01524a305eadad3ffd5369",
+    "040.npz": "835e608aac22dcbd96e75a0eab094f93a7473f261804cae2584d9fe8cf01b206",
+    "074.npz": "5557cee75eb9c0bd39c38cb2382bdec74086ae334a70cb86a1e011003ac029fa",
+    "055.npz": "8f0d4fca0057ded4f7e78111d031189d0ea09d9fa24f174912be8c4bfd5eadde",
+    "110.npz": "de1bd549e9dffee2c5c214a6c2f2be5d419becf330556913ef9196cd0c966e4f",
+    "109.npz": "0016c72d42eaeb9d10923b1656265ada1018c1ebc39dd63b68e9190b5a965efb",
+    "125.npz": "1125377359c6eededed74c8ced5f2de91e967bbae33beabd8427c94bf6a0231e",
+    "076.npz": "a66be81046577fd8dd011af85fc15b500bc1e5262e233247a0c3ef35d23c855e"
+  },
+  "models_sha256": {
+    "VAE_checkpoint.pt": "fa1e8bddef79596b349828e3ef032f95d933c87ad96fae1460549770f41b3a9b",
+    "VAE_l1_checkpoint.pt": "0937435b354814812809ecec6b632b6f63c37e286a4c50c2a02a593f48039087"
+  },
+  "paper_table_II_MKTDE_percent": {
+    "R1": -3.82,
+    "R2": 2.74,
+    "R3": 13.7,
+    "R4": 0.89,
+    "R5": -9.33
+  }
+}
